@@ -1,0 +1,1 @@
+quand on ouvre ton programme par jasperstudio de faire le lien entre le fichier et ton programme.
